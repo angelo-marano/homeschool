@@ -4,7 +4,7 @@
   "main": "index.js",
   "dependencies": {
     "graphql": "^14.5.8",
-    "graphql-yoga": "^1.18.3",
+    "graphql-yoga": "^6.1.1",
     "nexus": "^0.12.0-rc.9",
     "nexus-prisma": "^0.7.0-next.2",
     "prisma-client-lib": "^1.34.10"
